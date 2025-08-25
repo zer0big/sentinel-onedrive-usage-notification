@@ -18,8 +18,8 @@ DCR_API="2023-03-11"
 INGEST_API="2023-01-01"
 
 # ===== 런북에 적어둔 상수(현재 런북 코드의 값과 일치하도록 꼭 수정!) =====
-RUNBOOK_DCE_URI="https://dce-onedrive-logs-su3p.koreacentral-1.ingest.monitor.azure.com"
-RUNBOOK_DCR_IMMUTABLEID="dcr-7761e4d74dc245469a332804fa0bed99"
+RUNBOOK_DCE_URI="https://dce-onedrive-logs-8a2m.koreacentral-1.ingest.monitor.azure.com"
+RUNBOOK_DCR_IMMUTABLEID="dcr-7abc0ccdaef440e787c69b40147684f2"
 RUNBOOK_STREAM="Custom-OneDriveUsageLogs_CL"     # ← 현재 런북 코드가 V1 테이블을 쓰고 있으면 이 값 유지
 # 만약 스크립트에서 만든 V2 테이블을 런북에 쓰려면:  RUNBOOK_STREAM="$STREAM"
 

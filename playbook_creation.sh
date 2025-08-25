@@ -1,23 +1,19 @@
 #!/usr/bin/env bash
 # 기존에 생성된 Logic App(Playbook)에 권한을 부여하고 자동화 규칙을 생성 후, 데이터까지 검증하는 스크립트
-
 # --- 오류 발생 시 즉시 중단 ---
 set -euo pipefail
-
 # ==============================================================================
 # 섹션 1: 환경 변수 설정
 # ==============================================================================
 echo "--> [1/4] Setting up environment variables..."
-
 # --- Azure 기본 정보 (자동 감지) ---
 SUBSCRIPTION_ID=$(az account show --query id -o tsv)
 TENANT_ID=$(az account show --query tenantId -o tsv)
-
 # --- 핵심 리소스 이름 ---
 RG="RG-Sentinel-Demo"
-WS="LAW-Sentinel-Demo"
+WS="law-sentinel-demo"
 PLAYBOOK_RG="RG-Sentinel-Demo"
-PLAYBOOK_NAME="la-sentinel-incident-mailer" # 포털에서 생성하고 수정한 플레이북 이름
+PLAYBOOK_NAME="la-sentinel-incident-noti"
 
 # ==============================================================================
 # 섹션 2: 기존 플레이북에 권한 부여

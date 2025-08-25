@@ -9,7 +9,7 @@ TENANT_ID=$(az account show --query tenantId -o tsv)
 LOC="koreacentral"
 
 RG="RG-Sentinel-Demo"
-WS="LAW-Sentinel-Demo"
+WS="law-sentinel-demo"
 DCE="dce-onedrive-logs"
 DCR="dcr-onedrive-usage"
 AUTOMATION_ACCOUNT="auto-onedrive-monitor"
